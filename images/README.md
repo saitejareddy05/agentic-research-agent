@@ -1,6 +1,5 @@
-# Screenshots to add
+# Screenshots
 
-Take these from your n8n and add them here with exactly these names (README links to them):
 
 | File | What to capture |
 |---|---|
