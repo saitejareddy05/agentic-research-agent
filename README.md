@@ -93,5 +93,4 @@ Tried a real agentic tool and completed a small task with it. See [docs/part5-pr
 - Keys live in n8n Credentials, never in the repo. Remove credential IDs from exported workflow JSON before committing.
 - The agent has **no delete tool** for MongoDB by design.
 
-## Author
-Your Name · B.Tech CSE · CMR College of Engineering
+
